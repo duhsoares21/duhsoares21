@@ -20,12 +20,12 @@ Since 2012 I've worked at DevMedia, maintaining and evolving production systems 
 
 **Low level**
 
-- **[Brick Smash](https://github.com/duhsoares21/brick-smash)**: brick-breaker game written entirely by hand in x86-64 Assembly (NASM), with SDL3 and CMake.
+- **[Brick Smash](https://github.com/duhsoares21/The-Brick-Smash-Game)**: brick-breaker game written entirely by hand in x86-64 Assembly (NASM), with SDL3 and CMake.
 - **[The Snake Game](https://github.com/duhsoares21/thesnakegame)**: Snake for Windows, hand-written in x64 Assembly (MASM) with the Win32 API, GDI and XInput, no engine. There's also a [cross-platform version](https://github.com/duhsoares21/TheSnakeGame-NASM) in NASM and C with SDL.
 - **[asmdbg](https://github.com/duhsoares21/asmdbg)**: debugger and static analyzer for NASM + C x86-64 projects and 16-bit DOS programs, with 56 analysis rules and plain-language crash explanations.
 
 <p>
-  <a href="https://github.com/duhsoares21/brick-smash"><img src="assets/brick-smash.png" alt="Brick Smash gameplay" height="280"></a>
+  <a href="https://github.com/duhsoares21/The-Brick-Smash-Game"><img src="assets/brick-smash.png" alt="Brick Smash gameplay" height="280"></a>
   &nbsp;
   <a href="https://github.com/duhsoares21/asmdbg"><img src="https://github.com/duhsoares21/asmdbg/raw/main/docs/screenshots/depuracao-crash.png" alt="asmdbg explaining a crash" height="280"></a>
 </p>
